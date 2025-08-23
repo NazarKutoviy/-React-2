@@ -1,14 +1,20 @@
 import React from "react";
-import "./App.css";
-import SliderTask from "./components/SliderTask";
-import BoxTask from "./components/BoxTask";
+import Greeting from "./components/Greeting";
+import Message from "./components/Message";
+import Button from "./components/Button";
 
-export default function App() {
+function App() {
+  const handleClick = () => {
+    console.log("Кнопка натиснута!");
+  };
+
   return (
-    <div className="App">
-      <SliderTask />
-      <h2>Завдання 2: Рух коробки</h2>
-      <BoxTask />
+    <div>
+      <Greeting name="Іван" />
+      <Message text="Це моє друге React-завдання!" />
+      <Button onClick={handleClick} />
     </div>
   );
 }
+
+export default App;
